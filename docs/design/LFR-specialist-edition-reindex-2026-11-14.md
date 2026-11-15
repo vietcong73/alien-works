@@ -7,7 +7,7 @@
 
 ## Scope and design boundaries
 
-**Sixteen detailed designs** are organized in **seven specialist editions**. A shared edition denotes a family of Lisp/Scheme capabilities; each detailed design retains its own runtime independence, technical contracts, authority owner, test register and qualification obligations.
+The 14 November 2026 reindex organized **16 then-existing detailed designs** into **seven specialist editions**. With P05-D00 published on 16 November 2026, the current corpus contains **17 detailed designs**. A shared edition denotes a family of Lisp/Scheme capabilities; each detailed design retains its own runtime independence, technical contracts, authority owner, test register and qualification obligations.
 
 The **K0 minimal contract kernel** and **K1 optional mechanism portfolio** remain separate foundations. Their links and internal references are aligned to the new identifiers; their role and qualification policy are preserved.
 
@@ -21,11 +21,11 @@ The source review and concept files under `docs/reviews/` and `docs/concept/` ar
 | **P02** | Declarative Scheme Systems & Governed Execution | P02-D01, P02-D02 |
 | **P03** | Symbolic State Machines & Causal Histories | P03-D01, P03-D02 |
 | **P04** | Retrieval, Persistent Memory & Evidence | P04-D01 |
-| **P05** | Symbolic Computation & Interactive Worlds | P05-D00 (reserved), P05-D01, P05-D02, P05-D03 |
+| **P05** | Symbolic Computation & Interactive Worlds | P05-D00, P05-D01, P05-D02, P05-D03 |
 | **P06** | Adaptive Intelligence & Autonomous Systems | P06-D01, P06-D02, P06-D03, P06-D04 |
 | **P07** | Scientific Simulation & Experimental Systems | P07-D01, P07-D02 |
 
-**P05-D00 — Formal & Symbolic Computing** is reserved for the final specialist design. Its intended cross-domain scope includes formal semantics, symbolic reasoning, constraint solving, model checking, proof artifacts and program synthesis. Its placement in P05 does not make interactive worlds or game engines a dependency. This **D00 does not yet exist as a reviewed design**.
+**P05-D00 — Formal & Symbolic Computing** was reserved at reindex time and was subsequently designed and approved for publication on 16 November 2026. Its cross-domain scope includes formal semantics, symbolic reasoning, constraint solving, model checking, proof artifacts and program synthesis. Its placement in P05 does not make interactive worlds or game engines a dependency. [Read the published detailed design](./LFR-P05-D00-formal-symbolic-computing-architecture-2026-11-14.md).
 
 ## Exact old-to-new mapping
 
@@ -57,8 +57,8 @@ The source review and concept files under `docs/reviews/` and `docs/concept/` ar
 - Original design files are preserved by Git history at [`b0f14617af7f`](https://github.com/vietcong73/alien-works/tree/b0f14617af7f9ede2771f4469b974216ab87c3a9/docs/design). Legacy references in unchanged research/concept records can be resolved with this table.
 - This reindex makes **no change to ownership policies, runtime dependencies, authorization, implementation state or qualification claims**.
 
-## Next design
+## Subsequent design publication (16 November 2026)
 
-**P05-D00 — Formal & Symbolic Computing** is next for independent research and design review, after the specialist corpus has been renumbered.
+**P05-D00 — Formal & Symbolic Computing** has been reviewed and published as a standalone P05 detailed design. It was **not part of the original 16-file reindex**, and the historical old-to-new mapping above is intentionally unchanged. P05-D00 remains design-only and unimplemented.
 
-`16_SPECIALIST_DESIGNS / 7_EDITIONS / K0_K1_FOUNDATIONS / P05_D00_RESERVED / DOCUMENTATION_ONLY`
+`17_SPECIALIST_DESIGNS / 7_EDITIONS / K0_K1_FOUNDATIONS / P05_D00_PUBLISHED / DOCUMENTATION_ONLY`
